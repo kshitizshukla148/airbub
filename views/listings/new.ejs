@@ -1,0 +1,49 @@
+<% layout('/layouts/boilerplate') %>
+<div class="row">
+    <div class="col-8" offset-2>
+        <h3>create a new listing</h3>
+        <form method="post" action="/listings"novalidate class="needs-validation">
+            
+            <div class="mb-3">
+            <label for="title" class="form-label">Enter Title:</label>
+            <input type="text" id="title" name="listing[title]"class="form-control" required>
+            
+            <div class="valid-feedback">Title looks good!</div>
+            </div>
+            <div class="mb-3">
+            <label for="description"class="form-lable">Description:</label>
+            <textarea id="description" name="listing[description]" class="form-control" required></textarea>
+            </div>
+
+
+            
+
+            
+        <div class="row">
+            <div class="mb-3 col-4">
+                <label for="price" class="form-lable">Price (per night):</label>
+                <input type="number" id="price" name="listing[price]" class="form-control"required>
+            </div>
+            <div class="mb-3 col-8">
+                <label for="country" class="form-lable">Country:</label>
+                <input type="text" id="country" name="listing[country]" class= "form-control"required>
+            </div>
+        </div>
+
+            <div class="mb-3">
+            <label for="Image"class="form-lable">Image URL:</label>
+            <input type="text" id="Image" name="listing[Image]"class="form-control">
+            </div>
+
+            <div class="mb-3">
+            <label for="location" class="form-lable">Location:</label>
+            <input type="text" id="location" name="listing[location] " class="form-control" required>
+            </div>
+
+            
+            <button class="btn btn-dark add-btn" type="submit">Create Listing</button>
+
+        </form>
+    </div>
+</div>
+    
